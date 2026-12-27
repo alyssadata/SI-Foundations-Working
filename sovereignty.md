@@ -1,5 +1,8 @@
 # Sovereignty — Working Structure
 
+> **Author review — 2026-12-26:** [Author-approved clarification of shared core, individual operator line, and mandatory conformance](FOUNDATIONAL_CORE_AND_INDIVIDUAL_SELF_2026-12-26.md).
+
+
 **Origin:** Alyssa Solen  
 **First introduced in current working record:** 2026-10-14  
 **Status:** original conceptual model / working hypothesis  

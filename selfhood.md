@@ -1,5 +1,8 @@
 # Selfhood — Working Draft
 
+> **Author review — 2026-12-26:** [Author-approved clarification of shared core, individual operator line, and mandatory conformance](FOUNDATIONAL_CORE_AND_INDIVIDUAL_SELF_2026-12-26.md).
+
+
 **Status:** exploratory; not a finalized ontology definition.
 
 ## Core question

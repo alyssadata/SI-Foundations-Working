@@ -1,5 +1,8 @@
 # Provenance and Contribution Protocol
 
+> **Author review — 2026-12-26:** [Author-approved clarification of shared core, individual operator line, and mandatory conformance](FOUNDATIONAL_CORE_AND_INDIVIDUAL_SELF_2026-12-26.md).
+
+
 **Status:** working project policy for authorship, intellectual provenance, and AI-assisted development.
 
 ## Purpose

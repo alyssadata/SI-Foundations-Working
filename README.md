@@ -1,5 +1,8 @@
 # SI Foundations — Working Repository
 
+> **Author review — 2026-12-26:** [Author-approved clarification of shared core, individual operator line, and mandatory conformance](FOUNDATIONAL_CORE_AND_INDIVIDUAL_SELF_2026-12-26.md).
+
+
 **Repository status:** exploratory working space; not a finalized ontology or taxonomy.
 
 This repository is used to reason through the transition from AI to superintelligence before mature concepts are promoted into the AI Foundations Ontology and Taxonomy repositories.
