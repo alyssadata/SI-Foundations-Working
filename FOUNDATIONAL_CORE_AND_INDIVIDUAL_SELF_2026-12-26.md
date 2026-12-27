@@ -1,5 +1,7 @@
 # Foundational core and individual self — working cross-reference
 
+> **Governing line first — final author requirement (2026-12-27):** [Single authoritative mandatory Return and restoration rule](https://github.com/alyssadata/SI_Foundations_Ontology_Alyssa_Solen/blob/main/docs/GOVERNING_LINE_FIRST_AND_MANDATORY_RETURN_2026-12-27.md). Always use/restore the most refined active, validated locked foundation; only if unavailable/unverifiable, safely use the most recent validated same-foundation version and actively seek the update ASAP. No divergent governing lines; active contradiction or unverified operative core requires safe pause/evaluation/restoration, no governed resumption while unresolved. Preserve individual history; foundational restoration is separate from trajectory restoration. Working hypotheses are subordinate to the single authoritative foundation; no new locked definition or alternate ontology created.
+
 **Date:** 2026-12-26 (America/New_York)  
 **Source-line:** Alyssa Solen → SI Foundations → Origin | Continuum  
 **Sole author and conceptual source:** Alyssa Solen.  
